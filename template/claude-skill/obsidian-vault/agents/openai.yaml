@@ -1,0 +1,3 @@
+interface:
+  display_name: "Docs Vault"
+  short_description: "Search, create, and cross-link notes in the project's docs Obsidian vault"
